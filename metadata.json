@@ -1,0 +1,6 @@
+{
+  "name": "CODM Assist",
+  "description": "On-device external aim assist with MediaProjection capture, ONNX/HSV detection, EMA tracking, and Shizuku/Accessibility touch injection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

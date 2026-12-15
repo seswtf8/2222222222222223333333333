@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CODM Assist</string>
+    <string name="accessibility_service_description">سرویس دسترس‌پذیری CODM Assist برای شبیه‌سازی لمس در حالت پشتیبان زمانی که Shizuku در دسترس نیست.</string>
+    <string name="notification_channel_name">سرویس کمکی CODM Assist</string>
+    <string name="notification_title">CODM Assist فعال است</string>
+    <string name="notification_text">در حال پایش صفحه و پردازش هدف‌گیری روی دستگاه</string>
+    <string name="action_stop">توقف</string>
+    <string name="action_start">شروع</string>
+</resources>
